@@ -1,0 +1,8 @@
+streamlit
+langchain-groq
+langchain
+langchain-community
+crewai
+litellm
+duckduckgo-search
+wikipedia
